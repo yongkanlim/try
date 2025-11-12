@@ -1,0 +1,5 @@
+// Change Bootstrap default theme colors before importing
+$primary: #ff5722;  // Custom primary color (orange)
+
+// Import all Bootstrap styles
+@import "bootstrap/scss/bootstrap";
